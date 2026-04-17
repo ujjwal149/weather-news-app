@@ -8,4 +8,5 @@ const router = express.Router();
 //GET /api/weather/:city
 router.get("/:city",getWeather);
 
+
 export default router;
